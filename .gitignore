@@ -1,0 +1,16 @@
+.env
+.venv/
+runtime/
+__pycache__/
+.env.*
+!.env.example
+*.sqlite*
+*.db
+*.log
+*.jsonl
+*.pem
+*.key
+*.hwp
+*.pdf
+!data/생활관_지침.pdf
+*.mp4
